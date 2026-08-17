@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CuidApp - Unidos por un planeta mejor</title>
+
+  <link rel="stylesheet" href="style.css">
+<script>
+    if (localStorage.getItem("darkMode") === "enabled") {
+        document.documentElement.classList.add("dark-mode-preload");
+    }
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="icon" type="image/png" sizes="64x64" href="imagenes/iconoxd.png" >
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="logo">
+      <img src="imagenes/cuidapplogo.png" alt="CuidApp Logo">
+    </div>
+
+    <nav>
+
+      <a class="active" href="index.html">
+        🏠 Inicio
+      </a>
+
+      <a href="consejos.html">
+        🌿 Consejos
+      </a>
+
+      <a href="retos.html">
+        🏆 Retos
+      </a>
+
+      <a href="comunidades.html">
+        👥 Comunidades
+      </a>
+
+      <a href="recompensas.html">
+        🎁 Recompensas
+      </a>
+
+      <a href="premium.html" class="premium-link">
+      <i class="fa-solid fa-rocket"></i>
+      CuidApp Plus
+      </a>
+
+    </nav>
+
+    <div class="sidebar-card">
+      <h3>🌱</h3>
+      <p>Cada acción cuenta, cada persona suma.</p>
+      <span>¡Seamos el cambio!</span>
+    </div>
+
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main-content">
+
+    <!-- TOPBAR -->
+<header class="topbar">
+
+<div class="user-area">
+
+    <span class="refresh-message">
+        Actualiza la página si ocurre un error al activar el modo claro.
+    </span>
+
+    <button id="suggestionsBtn" class="icon-btn">
+        🔔
+    </button>
+
+    <button id="darkModeBtn" class="icon-btn dark-toggle">
+        🌙
+    </button>
+
+</div>
+
+</header>
+
+<div id="suggestionsPanel" class="suggestions-panel">
+
+  <h3>💡 Sugerencias ecológicas</h3>
+
+  <div class="suggestion-item">
+    🌱 Reduce el uso de plásticos de un solo uso.
+  </div>
+
+  <div class="suggestion-item">
+    ♻️ Separa correctamente los residuos reciclables.
+  </div>
+
+  <div class="suggestion-item">
+    💧 Ahorra agua cerrando el grifo cuando no lo uses.
+  </div>
+
+  <div class="suggestion-item">
+    🚲 Utiliza bicicleta o camina en trayectos cortos.
+  </div>
+
+</div>
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <div class="hero-text">
+        <h1>Juntos cuidamos nuestro planeta</h1>
+
+        <p>
+          Conecta, actúa y transforma tu entorno con soluciones digitales.
+        </p>
+
+        <div class="buttons">
+          <a href="#acciones" class="primary">
+            ¡Empieza Ahora!
+          </a>
+
+
+          <a href="#quienes-somos" class="secondary">
+            ¿Quienes somos?
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="imagenes/fondo titulo.png" alt="planeta ecologico">
+      </div>
+
+    </section>
+
+    <!-- CARDS -->
+    <section class="cards">
+
+      <div class="card">
+        <h2><i class="fa-solid fa-leaf"></i></h2>
+        <h3>Consejos ecológicos</h3>
+        <p>Aprende hábitos simples para cuidar el medio ambiente cada día.</p>
+      </div>
+
+      <div class="card">
+        <h2><i class="fa-solid fa-trophy"></i></h2>
+        <h3>Retos ambientales</h3>
+        <p>Participa en pequeños desafíos ecológicos y mejora tu impacto.</p>
+      </div>
+
+      <div class="card">
+        <h2><i class="fa-solid fa-book-open"></i></h2>
+        <h3>Educación ambiental</h3>
+        <p>Descubre información y datos importantes sobre el planeta.</p>
+      </div>
+
+    </section>
+
+    <!-- ACTIONS -->
+    <section id="acciones" class="actions">
+
+      <h2>Acciones que marcan la diferencia</h2>
+
+      <div class="action-grid">
+
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/reciclaje.jpg" alt="Reciclaje">
+          </div>
+          <h3>Recicla</h3>
+          <p>Separa correctamente plástico, vidrio y papel para reducir la contaminación y dar una segunda vida a los residuos de tu comunidad.</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/plantar.jpg" alt="Plantar árboles">
+          </div>
+          <h3>Planta árboles</h3>
+          <p>Contribuye al equilibrio ambiental sembrando árboles y creando espacios verdes que mejoren la calidad del aire y la vida urbana.</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/movilidad.jpg" alt="Movilidad sostenible">
+          </div>
+          <h3>Movilidad sostenible</h3>
+          <p>Utiliza bicicletas, transporte público o medios ecológicos para disminuir emisiones y construir ciudades más limpias.</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/ahorro.jpg" alt="Ahorro de agua">
+          </div>
+          <h3>Ahorro de agua</h3>
+          <p>Pequeñas acciones como cerrar el grifo o reutilizar agua ayudan a proteger uno de los recursos más importantes del planeta.</p>
+        </div>
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/energia.jpg" alt="Energía responsable">
+          </div>
+          <h3>Energía responsable</h3>
+          <p>Reduce el consumo eléctrico apagando dispositivos innecesarios y promoviendo el uso de energías limpias y eficientes.</p>
+        </div>
+
+        <div class="action-card">
+          <div class="action-image">
+            <img src="imagenes/comunidad.jpg" alt="Comunidad ecológica">
+          </div>
+          <h3>Comunidad ecológica</h3>
+          <p>Conecta con personas comprometidas con el medio ambiente y participa en iniciativas que generan un impacto positivo.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<!-- Footer -->
+<footer id="quienes-somos" class="footer">
+
+  <div class="footer-content">
+
+    <div class="footer-left">
+
+      <img src="imagenes/cuidapplogofooter.png" alt="CuidApp Logo">
+
+      <p>
+        CuidApp es un proyecto desarrollado por estudiantes con el propósito de promover la educación ambiental y motivar a personas de distintas comunidades a adoptar hábitos responsables que contribuyan al cuidado del planeta.
+      </p>
+
+    </div>
+
+    <div class="footer-right">
+
+      <h3>Nuestra misión</h3>
+
+      <ul>
+        <li>🌱 Fomentar la conciencia ambiental.</li>
+        <li>🤝 Conectar comunidades comprometidas.</li>
+        <li>♻️ Promover acciones sostenibles.</li>
+        <li>🌍 Generar un impacto positivo.</li>
+      </ul>
+
+    </div>
+
+  </div>
+<button id="donateBtn" class="donate-btn">
+    💚 Donar
+</button>
+<div id="donationModal" class="donation-modal">
+
+    <div class="donation-box">
+
+        <button id="closeDonation" class="close-donation">
+            ✕
+        </button>
+
+        <h2>💚 Apoya a CuidApp</h2>
+
+        <p>
+            Si deseas apoyar nuestro proyecto, puedes realizar una donación.
+        </p>
+
+        <img src="imagenes/yape.png" alt="Código QR para donar">
+
+        <p class="donation-note">
+            Escanea el código QR con Yape.
+        </p>
+
+    </div>
+
+</div>
+  <div class="footer-bottom">
+    <p>© 2026 CuidApp | Proyecto educativo desarrollado por estudiantes.</p>
+  </div>
+
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

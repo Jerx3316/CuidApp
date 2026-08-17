@@ -1,0 +1,1912 @@
+html{
+  scroll-behavior:smooth;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+  transition:0.2s;
+}
+
+body{
+  background:#f7f9f8;
+  overflow-x:hidden;
+}
+
+.container{
+  display:flex;
+  min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+  width:260px;
+  background:white;
+  padding:30px 20px;
+  border-right:1px solid #e7e7e7;
+}
+
+img {
+  width: 200px;
+}
+
+nav{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#244;
+  padding:15px 20px;
+  border-radius:14px;
+  transition:0.3s;
+  font-weight:500;
+}
+
+nav a:not(.active):hover{
+  background:#dff5f2;
+}
+
+.active:hover {
+  background:#59CFCA;
+}
+
+nav .active{
+  background:#4db6b2;
+  color:white;
+}
+
+.sidebar-card{
+  margin-top:20px;
+  background:#CEE8DD;
+  padding:25px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.sidebar-card h3{
+  font-size:40px;
+}
+
+.sidebar-card p{
+  margin:10px 0;
+  color:#456;
+}
+
+.sidebar-card span{
+  color:#f0a93b;
+  font-weight:600;
+}
+
+/* MAIN */
+
+.main-content{
+  flex:1;
+  padding:30px;
+}
+
+/* TOPBAR */
+
+.topbar{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.topbar input{
+  width:60%;
+  padding:18px;
+  border:none;
+  border-radius:40px;
+  background:white;
+  font-size:16px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+.user-area{
+  font-size:28px;
+  display:flex;
+  gap:20px;
+}
+
+/* HERO */
+
+.hero{
+  background:#dff3ee;
+  border-radius:30px;
+  padding:50px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:35px;
+}
+
+.hero-text{
+  max-width:500px;
+}
+
+.hero h1{
+  font-size:54px;
+  color:#165c63;
+  line-height:1.1;
+  margin-bottom:20px;
+}
+
+.hero p{
+  color:#456;
+  font-size:18px;
+  margin-bottom:25px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 450px;
+  display: flex;
+  justify-content: center;
+  transform:scale(1.8);
+  margin-right: 35px;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+}
+.buttons{
+  display:flex;
+  gap:15px;
+}
+
+.primary{
+  background:#49b6b0;
+  color:white;
+}
+
+a {
+  text-decoration:none;
+  color:white;
+  padding:15px 30px;
+  border:none;
+  border-radius:40px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+
+.primary:hover{
+  transform:translateY(-2px);
+}
+
+.secondary{
+  background:white;
+  border:2px solid #49b6b0;
+  color:#49b6b0;
+}
+
+.secondary:hover{
+  background:white;
+  transform:translateY(-2px);
+}
+
+.hero-image{
+  font-size:180px;
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+  margin-bottom:40px;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.05);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card h2{
+  font-size:45px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  margin-bottom:10px;
+  color:#133;
+}
+
+.card .fa-solid.fa-book-open{
+  color:#853f3f;
+  font-size:40px;
+}
+
+.card .fa-solid.fa-trophy{
+  color:#eab224;
+  font-size:40px;
+}
+
+.card .fa-solid.fa-leaf{
+  color:#4a9c50;
+  font-size:40px;
+}
+
+.card p{
+  color:#567;
+}
+
+/* ACTIONS */
+
+.actions{
+  background:white;
+  padding:30px;
+  border-radius:30px;
+}
+
+.actions h2{
+  margin-bottom:25px;
+  color:#144;
+}
+
+.action-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.action-card{
+  background:#f7faf9;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.action-card:hover{
+  transform:scale(1.02);
+}
+
+.image{
+  height:180px;
+}
+
+.recycle{
+  background:#95d5b2;
+}
+
+.plant{
+  background:#b7e4c7;
+}
+
+.bike{
+  background:#cdeccd;
+}
+
+.action-card h3{
+  padding:20px 20px 10px;
+  color:#144;
+}
+
+.action-card p{
+  padding:0 20px 20px;
+  color:#567;
+}
+
+.action-image{
+    height:220px;
+
+    overflow:hidden;
+
+    border-radius:15px;
+}
+
+.action-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* PANEL DE SUGERENCIAS */
+
+.icon-btn{
+    width:55px;
+    height:55px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#ffffff;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    transition:0.3s;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.icon-btn:hover{
+    background:#59CFCA ;
+    transform:scale(1.05);
+}
+
+.topbar{
+    position: relative;
+    z-index: 100;
+}
+
+.suggestions-panel{
+
+    position:absolute;
+
+    top:90px;
+    right:35px;
+
+    width:340px;
+
+    background:#ffffff;
+
+    border:2px solid #59CFCA;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 10px 30px rgba(89,207,202,0.15);
+
+    display:none;
+
+    z-index:1000;
+}
+
+.suggestions-panel.show{
+    display:block;
+}
+
+.suggestions-panel h3{
+    color:#2d7f7b;
+    margin-bottom:15px;
+}
+
+.suggestion-item{
+
+    background:#eefaf8;
+
+    border-left:4px solid #59CFCA;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    border-radius:12px;
+
+    transition:0.3s;
+}
+
+.suggestion-item:hover{
+    transform:translateX(5px);
+}
+/* footer */
+.footer{
+
+    margin-top:80px;
+
+    background:#2f4858;
+
+    color:white;
+
+    padding:60px 50px 20px;
+}
+
+.footer-content{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:60px;
+
+    flex-wrap:wrap;
+}
+
+.footer-left{
+
+    flex:1;
+    min-width:300px;
+}
+
+.footer-left img{
+
+    width:220px;
+
+    margin-bottom:20px;
+}
+
+.footer-left p{
+
+    line-height:1.8;
+
+    opacity:0.9;
+}
+
+.footer-right{
+
+    flex:1;
+    min-width:250px;
+}
+
+.footer-right h3{
+
+    margin-bottom:20px;
+
+    color:#59CFCA;
+}
+
+.footer-right ul{
+
+    list-style:none;
+}
+
+.footer-right li{
+
+    margin-bottom:12px;
+}
+
+.footer-bottom{
+
+    margin-top:40px;
+
+    padding-top:20px;
+
+    border-top:1px solid rgba(255,255,255,0.2);
+
+    text-align:center;
+
+    font-size:0.9rem;
+
+    opacity:0.8;
+}
+
+/* ======================= CABECERAS DE SUBPÁGINAS
+======================= */
+
+.page-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.page-header h1{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+.page-header p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+/* =======================
+  CONSEJOS
+======================= */
+
+.tips-page .page-header h1{
+
+    color:#2E7D32;
+}
+
+.tips-page .page-header h1::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:5px;
+
+    background:#43A047;
+
+    border-radius:20px;
+
+    margin:15px auto 0;
+}
+
+.tips-page .page-header p{
+
+    color:#4F6B4F;
+}
+
+/* =======================
+  RETOS
+======================= */
+
+/* =======================
+   RETOS
+======================= */
+
+.challenge-page .page-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.challenge-page .page-header h1{
+
+    font-size:3rem;
+
+    color:#D99000;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+.challenge-page .page-header h1::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:5px;
+
+    background:#F4B942;
+
+    border-radius:20px;
+
+    margin:15px auto 0;
+}
+
+.challenge-page .page-header p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    color:#A67800;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+/* GRID */
+
+.challenges-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-bottom:50px;
+}
+
+/* TARJETAS */
+
+.challenge-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    border-top:5px solid #F4B942;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.challenge-card h3{
+
+    color:#D99000;
+
+    margin-bottom:12px;
+}
+
+.challenge-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+.challenge-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(244,185,66,0.25);
+}
+
+/* DESTACADO */
+
+.challenge-highlight{
+
+    background:#F4B942;
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(244,185,66,0.3);
+}
+
+.challenge-highlight h2{
+
+    margin-bottom:15px;
+}
+
+.challenge-highlight p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+}
+
+/* =======================
+  CONSEJOS
+======================= */
+
+.tips-page .page-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.tips-page .page-header h1{
+
+    font-size:3rem;
+
+    color:#2E7D32;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+.tips-page .page-header h1::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:5px;
+
+    background:#43A047;
+
+    border-radius:20px;
+
+    margin:15px auto 0;
+}
+
+.tips-page .page-header p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    color:#4F6B4F;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+/* GRID */
+
+.tips-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-bottom:50px;
+}
+
+/* TARJETAS */
+
+.tip-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    border-top:5px solid #43A047;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.tip-card h3{
+
+    color:#2E7D32;
+
+    margin-bottom:12px;
+}
+
+.tip-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+.tip-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(67,160,71,0.25);
+}
+
+/* CONSEJO DESTACADO */
+
+.featured-tip{
+
+    background:#43A047;
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(67,160,71,0.3);
+}
+
+.featured-tip h2{
+
+    margin-bottom:15px;
+}
+
+.featured-tip p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+}
+
+/* =======================
+  RECOMPENSAS
+======================= */
+
+.rewards-page .page-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.rewards-page .page-header h1{
+
+    font-size:3rem;
+
+    color:#7B1FA2;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+.rewards-page .page-header h1::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:5px;
+
+    background:#9C27B0;
+
+    border-radius:20px;
+
+    margin:15px auto 0;
+}
+
+.rewards-page .page-header p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    color:#6A1B9A;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+/* GRID */
+
+.rewards-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-bottom:50px;
+}
+
+/* TARJETAS */
+
+.reward-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    border-top:5px solid #9C27B0;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.reward-card h3{
+
+    color:#7B1FA2;
+
+    margin-bottom:12px;
+}
+
+.reward-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+.reward-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(156,39,176,0.25);
+}
+
+/* RECOMPENSA DESTACADA */
+
+.featured-reward{
+
+    background:#9C27B0;
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(156,39,176,0.3);
+}
+
+.featured-reward h2{
+
+    margin-bottom:15px;
+
+    font-size:2rem;
+}
+
+.featured-reward p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+}
+
+/* =======================
+  COMUNIDADES
+======================= */
+
+.community-page .page-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+}
+
+.community-page .page-header h1{
+
+    font-size:3rem;
+
+    color:#04448e;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+}
+
+.community-page .page-header h1::after{
+
+    content:"";
+
+    display:block;
+
+    width:100px;
+
+    height:5px;
+
+    background:#338ad1;
+
+    border-radius:20px;
+
+    margin:15px auto 0;
+}
+
+.community-page .page-header p{
+
+    max-width:750px;
+
+    margin:auto;
+
+    color:#175082;
+
+    line-height:1.8;
+
+    font-size:1.1rem;
+}
+
+/* LISTA DE COMUNIDADES */
+
+.communities-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+}
+
+.community-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:25px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    border-left:6px solid #42A5F5;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.community-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 15px 30px rgba(66,165,245,0.25);
+}
+
+.community-image{
+
+    width:220px;
+
+    height:140px;
+
+    border-radius:15px;
+
+    background:#E3F2FD;
+
+    flex-shrink:0;
+
+    overflow:hidden;
+}
+
+.community-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+}
+
+.community-info h3{
+
+    color:#1565C0;
+
+    margin-bottom:10px;
+}
+
+.community-info p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+.premium-link{
+
+    background:linear-gradient(
+        135deg,
+        #FF9800,
+        #FF6F00
+    ) !important;
+
+    color:white !important;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    margin-top:10px;
+
+    box-shadow:0 5px 15px rgba(255,111,0,0.3);
+
+    transition:0.3s;
+}
+
+.premium-link:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(255,111,0,0.4);
+}
+
+/* =======================
+   PREMIUM HERO
+======================= */
+
+.premium-hero{
+
+    text-align:center;
+
+    background:linear-gradient(
+        135deg,
+        #FF9800,
+        #FF6F00
+    );
+
+    color:white;
+
+    padding:70px 40px;
+
+    border-radius:25px;
+
+    margin-bottom:60px;
+}
+
+.premium-badge{
+
+    display:inline-block;
+
+    background:rgba(255,255,255,0.2);
+
+    padding:10px 20px;
+
+    border-radius:50px;
+
+    font-size:0.9rem;
+
+    margin-bottom:20px;
+
+    font-weight:600;
+}
+
+.premium-hero h1{
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.premium-hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    font-size:1.15rem;
+}
+
+.premium-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:14px 28px;
+
+    background:white;
+
+    color:#FF6F00;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.premium-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* BENEFICIOS */
+
+.premium-benefits{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+    margin-bottom:60px;
+}
+
+.benefit-box{
+
+    background:white;
+
+    text-align:center;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.05);
+
+    transition:0.3s;
+}
+
+.benefit-box:hover{
+
+    transform:translateY(-8px);
+}
+
+.benefit-box i{
+
+    font-size:2.5rem;
+
+    color:#FF9800;
+
+    margin-bottom:15px;
+}
+
+.benefit-box h3{
+
+    color:#E65100;
+
+    margin-bottom:10px;
+}
+
+.benefit-box p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+/* SECCIÓN FINAL */
+
+.premium-reason{
+
+    text-align:center;
+
+    background:#FFF3E0;
+
+    padding:40px;
+
+    border-radius:20px;
+}
+
+.premium-reason h2{
+
+    color:#E65100;
+
+    margin-bottom:15px;
+}
+
+.premium-reason p{
+
+    max-width:800px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+    color:#666;
+}
+
+.main-content{
+
+    opacity:0;
+
+    animation: fadeContent 0.7s ease forwards;
+}
+
+/* =========================
+MODO OSCURO
+========================= */
+
+body.dark-mode {
+    background: #151a1d;
+    color: #eeeeee;
+}
+
+/* Contenido principal */
+body.dark-mode .main-content {
+    background: #151a1d;
+}
+
+/* Textos */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p {
+    color: #eeeeee;
+}
+
+/* Tarjetas */
+body.dark-mode .card,
+body.dark-mode .action-card,
+body.dark-mode .challenge-card,
+body.dark-mode .suggestion-item {
+    background: #20272b;
+    color: #eeeeee;
+}
+
+/* Textos dentro de tarjetas */
+body.dark-mode .card p,
+body.dark-mode .action-card p,
+body.dark-mode .challenge-card p {
+    color: #c9d0d3;
+}
+
+/* Barra superior */
+body.dark-mode .topbar {
+    background: #1b2125;
+}
+
+/* Panel de sugerencias */
+body.dark-mode .suggestions-panel {
+    background: #20272b;
+    color: #eeeeee;
+}
+
+/* Footer */
+body.dark-mode footer {
+    background: #111517;
+    color: #eeeeee;
+}
+
+/* Enlaces del footer */
+body.dark-mode footer a {
+    color: #dddddd;
+}
+
+.dark-toggle {
+    margin-left: 8px;
+}
+
+/* =========================
+   AJUSTES DEL MODO OSCURO
+========================= */
+
+/* HERO */
+body.dark-mode .hero h1 {
+    color: #174f57;
+}
+
+body.dark-mode .hero p {
+    color: #526b72;
+}
+
+/* Botón secundario del hero */
+body.dark-mode .hero .secondary {
+    background: #ffffff;
+    color: #21a89f;
+}
+
+/* Tarjetas principales */
+body.dark-mode .cards .card {
+    background: #20272b;
+}
+
+body.dark-mode .cards .card h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode .cards .card p {
+    color: #c8d0d3;
+}
+
+/* Sección de acciones */
+body.dark-mode .actions {
+    color: #eeeeee;
+}
+
+body.dark-mode .actions h2 {
+    color: #eeeeee;
+}
+
+/* Tarjetas de acciones */
+body.dark-mode .action-card {
+    background: #20272b;
+}
+
+body.dark-mode .action-card h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode .action-card p {
+    color: #c8d0d3;
+}
+
+/* =========================
+   HERO - MODO OSCURO
+========================= */
+
+body.dark-mode .hero {
+    background: #193c3f;
+}
+
+/* Título principal */
+body.dark-mode .hero h1 {
+    color: #f1f7f6;
+}
+
+/* Texto debajo del título */
+body.dark-mode .hero p {
+    color: #c8dddd;
+}
+
+/* Botón principal */
+body.dark-mode .hero .primary {
+    background: #45bdb5;
+    color: #ffffff;
+}
+
+/* Botón secundario */
+body.dark-mode .hero .secondary {
+    background: transparent;
+    color: #6dd5ce;
+    border-color: #6dd5ce;
+}
+
+/* Efecto al pasar el mouse */
+body.dark-mode .hero .primary:hover {
+    background: #36a9a1;
+}
+
+body.dark-mode .hero .secondary:hover {
+    background: #6dd5ce;
+    color: #193c3f;
+}
+
+/* =========================
+ACCIONES - FONDO OSCURO
+========================= */
+
+body.dark-mode .actions {
+    background: #151a1d;
+}
+
+body.dark-mode .actions h2 {
+    color: #f1f1f1;
+}
+
+/* =========================
+CONSEJOS - MODO OSCURO
+========================= */
+
+body.dark-mode.tips-page .main-content {
+    background: #151a1d;
+}
+
+/* Encabezado */
+body.dark-mode.tips-page .page-header h1 {
+    color: #33d60f;
+}
+
+body.dark-mode.tips-page .page-header p {
+    color: #d0d7d9;
+}
+
+body.dark-mode.tips-page .tip-card {
+    background: #20272b;
+}
+
+body.dark-mode.tips-page .tip-card h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode.tips-page .tip-card p {
+    color: #d0d7d9;
+}
+
+/* =========================
+COMUNIDADES - MODO OSCURO
+========================= */
+
+body.dark-mode.communities-page .main-content {
+    background: #151a1d;
+}
+
+body.dark-mode.communities-page h1 {
+    color: #f1f1f1;
+}
+
+body.dark-mode.communities-page > .main-content > p {
+    color: #d0d7d9;
+}
+
+/* Tarjetas de comunidades */
+
+body.dark-mode.communities-page .community-card {
+    background: #20272b;
+}
+
+body.dark-mode.communities-page .community-card h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode.communities-page .community-card p {
+    color: #d0d7d9;
+}
+
+/* =========================
+COMUNIDADES - TARJETAS
+MODO OSCURO
+========================= */
+
+body.dark-mode .communities-section .community-card {
+    background: #20272b;
+}
+
+body.dark-mode .communities-section .community-info h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode .communities-section .community-info p {
+    color: #d0d7d9;
+}
+
+/* =========================
+RECOMPENSAS - MODO OSCURO
+========================= */
+
+body.dark-mode.rewards-page .main-content {
+    background: #151a1d;
+}
+
+body.dark-mode.rewards-page h1 {
+    color: #9d4fd4;
+}
+
+body.dark-mode.rewards-page > .main-content > p {
+    color: #d0d7d9;
+}
+
+/* Tarjetas de recompensas */
+
+body.dark-mode.rewards-page .reward-card {
+    background: #20272b;
+}
+
+body.dark-mode.rewards-page .reward-card h3 {
+    color: #f1f1f1;
+}
+
+body.dark-mode.rewards-page .reward-card p {
+    color: #d0d7d9;
+}
+
+/* =========================
+CUIDAPP PLUS
+TARJETAS INFERIORES
+MODO OSCURO
+========================= */
+
+body.dark-mode .benefit-box {
+    background: #20272b;
+}
+
+body.dark-mode .benefit-box h3 {
+    color: #f3ea6a;
+}
+
+body.dark-mode .benefit-box p {
+    color: #d0d7d9;
+}
+
+body.dark-mode .premium-reason {
+    background: #20272b;
+}
+
+body.dark-mode .premium-reason h2 {
+    color: #f8b76d;
+}
+
+/* =========================
+SIDEBAR - MODO OSCURO
+========================= */
+
+body.dark-mode .sidebar {
+    background: #11181b;
+}
+
+body.dark-mode .sidebar nav a {
+    color: #d7e0e2;
+}
+
+body.dark-mode .sidebar nav a:hover {
+    background: #202a2e;
+}
+
+body.dark-mode .sidebar nav a.active {
+    background: #263438;
+    color: #ffffff;
+}
+
+body.dark-mode .sidebar-card {
+    background: #202a2e;
+    color: #ffffff;
+}
+
+body.dark-mode .sidebar-card p {
+    color: #d0d7d9;
+}
+
+body.dark-mode .sidebar-card span {
+    color: #8ed8d2;
+}
+
+/* Evita que la página aparezca clara antes de activar el modo oscuro */
+
+html.dark-mode-preload {
+    background: #151a1d;
+}
+
+html.dark-mode-preload body {
+    background: #151a1d;
+}
+
+/* =========================
+   DONACIONES
+========================= */
+
+.donate-btn {
+    padding: 10px 20px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #21a89f;
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.donate-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Ventana */
+
+.donation-modal {
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    z-index: 10000;
+
+    padding: 20px;
+}
+
+.donation-modal.show {
+    display: flex;
+}
+
+
+/* Caja */
+
+.donation-box {
+    position: relative;
+
+    width: 100%;
+    max-width: 400px;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+
+    animation: donationAppear 0.3s ease;
+}
+
+.donation-box h2 {
+    color: #21a89f;
+}
+
+.donation-box p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* QR */
+
+.donation-box img {
+    display: block;
+
+    width: 230px;
+    max-width: 80%;
+
+    margin: 20px auto;
+
+    border-radius: 12px;
+}
+
+
+/* Cerrar */
+
+.close-donation {
+    position: absolute;
+
+    top: 12px;
+    right: 16px;
+
+    border: none;
+    background: transparent;
+
+    font-size: 22px;
+
+    color: #777;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.close-donation:hover {
+    color: #e74c3c;
+    transform: scale(1.1);
+}
+
+
+.donation-note {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+body.dark-mode .donation-box {
+    background: #20272b;
+}
+
+body.dark-mode .donation-box p {
+    color: #d0d7d9;
+}
+
+body.dark-mode .close-donation {
+    color: #cfd8dc;
+}
+
+/* Evitar flash claro en el sidebar */
+
+html.dark-mode-preload .sidebar {
+    background: #11181b;
+}
+
+html.dark-mode-preload .sidebar nav a {
+    color: #d7e0e2;
+}
+
+html.dark-mode-preload .sidebar-card {
+    background: #202a2e;
+    color: #ffffff;
+}
+
+html.dark-mode-preload .sidebar nav a.active {
+    background: #263438;
+    color: #ffffff;
+}
+
+/* =========================
+   MENSAJE DE ACTUALIZACIÓN
+========================= */
+
+.refresh-message {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    color: #9aa0a3;
+    margin-right: 12px;
+    opacity: 0.75;
+    white-space: nowrap;
+}
+
+
+/* Modo oscuro */
+
+body.dark-mode .refresh-message {
+    color: #777f83;
+    opacity: 0.8;
+}
+/* =========================
+TOPBAR - MODO OSCURO
+========================= */
+
+body.dark-mode .topbar {
+    background: #151a1d;
+}
+
+/* Animación */
+
+@keyframes donationAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.9) translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+
+}
+
+@keyframes fadeContent{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+.challenge-card,
+.tip-card,
+.reward-card,
+.community-card,
+.benefit-box,
+.action-card{
+
+    animation: cardFade 0.8s ease;
+}
+
+@keyframes cardFade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(25px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1100px){
+
+  .cards,
+  .action-grid{
+    grid-template-columns:1fr;
+  }
+
+  .hero{
+    flex-direction:column;
+    text-align:center;
+    gap:30px;
+  }
+
+  .topbar{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .topbar input{
+    width:100%;
+  }
+
+}
